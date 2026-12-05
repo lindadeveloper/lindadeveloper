@@ -1,12 +1,12 @@
 ## Hi there 👋 I'm Linda
 
-- 👩🏻‍💼 Who am I: I'm a Front-End Developer working towards becoming a Full Stack Engineer.
+- 👩🏻‍💼 Who am I: I'm a Software Developer with an e-commerce and interior design background.
 - 🌱 What I'm doing right now:
     - Completing backend courses on Scrimba
     - Building real-world projects from scratch
-    - Pursuing a Bachelor of Science in Computer Science (starting 2027)
+    - Pursuing a Bachelor of Science in Computer Science (starting 2027 or 2028)
 - 💖 What I care about: Clean code, accessible & user friendly UX UI design
-- 🧩 Tech I'm using: HTML, CSS, JavaScript, React, Python & more to come...
+- 🧩 Tech I'm using: HTML, CSS, JavaScript, React, Typescript, REST API, Python, SQL, Firebase, Node.js, Express.js & more to come...
 - ⭐ My other skills: I have a strong eye for design & I am knowledgable in E-commerce 
 - 🐶 Fun fact: I have corgi (@LoveyTheCorgi on instagram)
 
@@ -26,6 +26,7 @@
 
 ---
 ## Scrimba Courses I've Completed
+- <a href="https://scrimba.com/fullstack-path-c0fullstack;cert23wfboWopPxAL3xwHLHRThXFmTPuzjfYVwvTWXu9nmVTinme" target="_blank">Full Stack Developer Path Certificate</a>
 - <a href="https://scrimba.com/u4217c86:certs;cert24zAwPPowRJgx81zpwEyoCV9kdEQSCPobBTwe" target="_blank">Frontend Developer Path Certificate</a>
 - <a href="https://scrimba.com/u4217c86:certs;cert2JbLs3qgBCH5LHyQEaSKoXA68gKCM4t36po7Uq" target="_blank">Advanced React Certificate</a>
 - <a href="https://scrimba.com/u4217c86:certs;cert2ffentAFN4SDvgrudzahFgirHjr9hGAbwuKjsHq42cFxti" target="_blank">Advanced JavaScript Certificate</a>
