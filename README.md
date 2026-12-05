@@ -1,6 +1,6 @@
 ## Hi there 👋 I'm Linda
 
-- 👩🏻‍💼 Who am I: I'm a Software Developer with an e-commerce and interior design background.
+- 👩🏻‍💼 Who am I: I'm a Full Stack Web Developer with an e-commerce and interior design background.
 - 🌱 What I'm doing right now:
     - Completing backend courses on Scrimba
     - Building real-world projects from scratch
