@@ -6,7 +6,7 @@
     - Building real-world projects from scratch
     - Pursuing a Bachelor of Science in Computer Science (starting 2027 or 2028)
 - 💖 What I care about: Clean code, accessible & user friendly UX UI design
-- 🧩 Tech I'm using: HTML, CSS, JavaScript, React, Typescript, REST API, Python, SQL, Firebase, Node.js, Express.js & more to come...
+- 🧩 Tech I'm using: HTML, CSS, JavaScript, React, Next.js, Tailwind CSS, Typescript, REST API, Python, SQL, Firebase, Node.js, Express.js
 - ⭐ My other skills: I have a strong eye for design & I am knowledgable in E-commerce 
 - 🐶 Fun fact: I have corgi (@LoveyTheCorgi on instagram)
 
